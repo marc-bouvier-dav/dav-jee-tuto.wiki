@@ -1,4 +1,5 @@
 - Clarifier les technos en s'inspirant de [cette page](http://docs.oracle.com/javaee/6/firstcup/doc/gcrky.html).
 - Déplacer les exemples de Spring pour ne pas induire en erreur (alternatives)
 - Faire des exemples sur les fonctionalités les plus courantes (différents types de managed beans, CDI, EJB, JTA, JPA, JaxRs ...)
+- [Conseils](http://stackoverflow.com/questions/5739099/how-to-design-and-architect-a-java-java-ee-web-application?rq=1)
 - [Spring to java EE](http://www.oracle.com/technetwork/articles/java/springtojavaee4-1592643.html)
