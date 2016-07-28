@@ -1,0 +1,3 @@
+- Clarifier les technos en s'inspirant de [cette page](http://docs.oracle.com/javaee/6/firstcup/doc/gcrky.html).
+- Déplacer les exemples de Spring pour ne pas induire en erreur (alternatives)
+- Faire des exemples sur les fonctionalités les plus courantes (différents types de managed beans, CDI, EJB, JTA, JPA, JaxRs ...)
