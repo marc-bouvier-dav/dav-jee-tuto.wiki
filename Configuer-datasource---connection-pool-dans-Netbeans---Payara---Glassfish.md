@@ -4,7 +4,8 @@ La ressource JNDI crée est la suivante :
  - Nom de la base de données : davidson_005
 
 Ce tutorial pourra être adapté pour créer d'autres sources de données.
-*Disclaimer : La configuration de ces sources de données est sommaire et ne prend pas en compte des problématiques du monde réel (sécurité, sacalabilité). Ne pas utiliser en environnement de production tel quel.*
+
+***Disclaimer : La configuration de ces sources de données est sommaire et ne prend pas en compte des problématiques du monde réel (sécurité, sacalabilité). Ne pas utiliser en environnement de production tel quel.***
 
 
 - Dans Netbeans, ouvrir l'onglet Services
