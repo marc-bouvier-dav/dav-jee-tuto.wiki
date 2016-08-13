@@ -12,9 +12,27 @@
 - Servers > Glassfish Server > View domain admin console
 ![View admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/006-view-admin.PNG)
 - L'interface d'administration de Glassfish/Payara doit s'ouvrir (http://localhost:4848)
-![View admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/006-JDBC.PNG)
+- JDBC > Connection Pools
+![Glassfish / Payara admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/006-JDBC.PNG)
+- new 
 ![Glassfish / Payara admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/007-connection-pools.PNG)
+- Choisir un nom (ex. Davidson-005-persistence-pool)
+- Ressource type : javax.sql.DataSource
+- Database Driver Vendor : Derby
+- next
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/008-davidson-005-persistence-pool.PNG)
+- Additional properties : 
+- User : davidson_005
+- DatabaseName : davidson_005
+- DataSourceName : davidson_005
+- ServerName : localhost
+- CreateDatabase : true
+- PortNumber : 1527
+- Password : davidson_005
+- finish
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/009-addistional-properties.PNG)
+- JDBC > Resources > new
+![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/010-JDBC.PNG)
+- 
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/010-jdbc-resources.PNG)
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/011-datasource-jdbc.PNG)
