@@ -3,7 +3,8 @@ La ressource JNDI crée est la suivante :
  - Nom jndi : jdbc/davidson-005
  - Nom de la base de données : davidson_005
 
-Ce tutorial pourra être adapté pour créer d'autres sources de données.
+Disclaimer : Ce tutorial pourra être adapté pour créer d'autres sources de données.
+La configuration de ces sources de données est sommaire et ne prend pas en compte des problématiques du monde réel (sécurité, sacalabilité). Ne pas utiliser en environnement de production tel quel.
 
 
 - Dans Netbeans, ouvrir l'onglet Services
@@ -12,7 +13,7 @@ Ce tutorial pourra être adapté pour créer d'autres sources de données.
 - Créer une base de données JavaDb (Derby) : Databases > JavaDb > Create database
 ![Create database](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/002-create-database.PNG)
 
-- choisir un nom pour la base de données (par exemple davidson_005
+- choisir un nom pour la base de données pas de mot de passe (par exemple davidson_005)
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/003-create-database-davidson.PNG)
 
 - La base de données doit apparaître
