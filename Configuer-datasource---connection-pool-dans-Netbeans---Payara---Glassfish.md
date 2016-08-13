@@ -12,6 +12,7 @@
 - Servers > Glassfish Server > View domain admin console
 ![View admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/006-view-admin.PNG)
 - L'interface d'administration de Glassfish/Payara doit s'ouvrir (http://localhost:4848)
+![View admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/006-JDBC.PNG)
 ![Glassfish / Payara admin](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/007-connection-pools.PNG)
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/008-davidson-005-persistence-pool.PNG)
 ![](https://raw.githubusercontent.com/marc-bouvier-dav/dav-jee-tuto/master/005-persistence/tuto-datasource-connection-pool/009-addistional-properties.PNG)
