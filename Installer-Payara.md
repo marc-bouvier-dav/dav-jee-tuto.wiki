@@ -1,5 +1,0 @@
-Le serveur Glassfish n'ayant plus de support une alternative basée sur glassfish a vu le jour Payara.
-Cette mouture du serveur est dérivée du Glassfish Open Source Edition.
-
-Téléchargement (Payara server full) : http://www.payara.fish/downloads
-
