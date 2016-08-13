@@ -1,4 +1,5 @@
 Ce tutorial permet de créer une connectionPool et une ressource JDBC dans Glasshfish Payara.
+Il répond au prérequis du projet [005-persistence](https://github.com/marc-bouvier-dav/dav-jee-tuto/tree/master/005-persistence).
 La ressource JNDI crée est la suivante : 
  - Nom jndi : jdbc/davidson-005
  - Nom de la base de données : davidson_005
