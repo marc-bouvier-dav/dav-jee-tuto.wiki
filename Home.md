@@ -7,6 +7,12 @@ Exercices
 Ressources
 ==========
 
+Support de formation
+--------------------
+
+ - [Plaquette de la formation](https://docs.google.com/presentation/d/1awLojEAzBs3Q5Qr5qpSFAFd5L0T2q6T-iTgk72UhUhQ/edit?usp=sharing)
+ - [Support de la formation (session 1)](https://docs.google.com/presentation/d/1dZ1Pm5hClmd_zUoxkQ_AnXqLjeD0w9PAckaBZl268ws/edit?usp=sharing)
+
 Java EE 6 
 ---------
 
