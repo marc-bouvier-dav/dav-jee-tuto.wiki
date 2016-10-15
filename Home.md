@@ -1,17 +1,24 @@
 Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
+Support de formation
+====================
+
+ - [Plaquette de la formation](https://docs.google.com/presentation/d/1awLojEAzBs3Q5Qr5qpSFAFd5L0T2q6T-iTgk72UhUhQ/edit?usp=sharing)
+ - [Support de la formation (session 1)](https://docs.google.com/presentation/d/1dZ1Pm5hClmd_zUoxkQ_AnXqLjeD0w9PAckaBZl268ws/edit?usp=sharing)
 
 Exercices
 =========
- - 
+
 
 Ressources
 ==========
 
-Support de formation
---------------------
+Exemples
+--------
 
- - [Plaquette de la formation](https://docs.google.com/presentation/d/1awLojEAzBs3Q5Qr5qpSFAFd5L0T2q6T-iTgk72UhUhQ/edit?usp=sharing)
- - [Support de la formation (session 1)](https://docs.google.com/presentation/d/1dZ1Pm5hClmd_zUoxkQ_AnXqLjeD0w9PAckaBZl268ws/edit?usp=sharing)
+- [Mettre un composite component à jour (update)](http://stackoverflow.com/questions/9726818/jsf-updating-a-composite-component#)
+
+Tutoriaux Officiels Oracle
+==========================
 
 Java EE 6 
 ---------
