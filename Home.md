@@ -1,4 +1,8 @@
-Welcome to the dav-jee-tuto wiki!
+Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
+
+Exercices
+---------
+ - 
 
 Java EE 6 
 ---------
