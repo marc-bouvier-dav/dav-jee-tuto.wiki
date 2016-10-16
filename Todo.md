@@ -1,2 +1,3 @@
  - JSF : parler un peu plus de jsfc
  - JSF : parler de ui:decorate
+ - JSF : resources et bundles et localisation des labels...
