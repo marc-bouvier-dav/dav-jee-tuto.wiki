@@ -11,7 +11,7 @@ Exercices
 JSF
 ---
 
- - [composite:component](./JSF-:-composite-composant)
+ - [composite:component](./Excerices-:-composite-composant)
 
 Ressources
 ==========
