@@ -8,6 +8,10 @@ Support de formation
 Exercices
 =========
 
+JSF
+---
+
+ - [composite:component](JSF-:-composite-composant)
 
 Ressources
 ==========
