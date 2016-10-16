@@ -12,6 +12,13 @@ JSF
 ---
 
  - [composite:component](./Exercices-:-composite:composant)
+ - [templating](./Exercices-:-templating)
+ - 
+
+JPA
+---
+
+
 
 Ressources
 ==========
