@@ -28,6 +28,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 --------
 
 - [Mettre un composite component à jour (update)](http://stackoverflow.com/questions/9726818/jsf-updating-a-composite-component#)
+ - [Créer une fonction EL personnalisée](http://stackoverflow.com/questions/7079978/how-to-create-a-custom-el-function)
 
 3.2 Livres
 ----------
