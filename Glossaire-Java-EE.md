@@ -24,15 +24,16 @@
 ## legacy
 ## ERP
 ## JDBC
+## Base de données
 ## SQL
 ## JTA
 ## Transaction
 ## Serveur HTTP
 ## Conteneur Web
-
-
-
-
-
-
+## Composant Web
+## Servlet
+## JSTL
+## Scope
+## I18n
+## Taglib
 
