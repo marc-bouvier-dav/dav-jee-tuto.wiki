@@ -18,7 +18,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 2.2 JPA
 ---
 
- - [@ManyToMany](./Exercices-:-@ManyToMany)
+ - [Entities](./Exercices-:-Entities)
 
 3. Ressources
 ==========
