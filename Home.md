@@ -18,8 +18,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 2.2 JPA
 ---
 
-A venir
-
+ - [@ManyToMany](./Exercices-:-@ManyToMany)
 
 3. Ressources
 ==========
