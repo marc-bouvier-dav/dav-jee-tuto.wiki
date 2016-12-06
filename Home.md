@@ -21,6 +21,10 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 
  - [Entities](./Exercices-:-Entities)
 
+2.3 Configuration
+
+ - [Externaliser la configuration](./Exercices-:-Externalisation-de-la-configuration)
+
 3. Ressources
 ==========
 
