@@ -14,6 +14,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 
  - [composite:component](./Exercices-:-composite:composant)
  - [templating](./Exercices-:-templating)
+ - [Externalisation des libellés](./Exercices-:-externalisation-libelles)
 
 2.2 JPA
 ---
