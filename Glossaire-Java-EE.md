@@ -1,39 +1,38 @@
+## API
+## Base de données
+## Beans d'entreprise
+## CDI
+## Composant Web
+## Conteneur Web
+## EJB
+## EL
+## ERP
+## Facelet
+## Framework
+## HTTP
+## I18n
+## IDE / EDI
+## J2EE
 ## Java
 ## Java SE
-## J2EE
-## JDK
-## JSR
-## Framework
-## API
-## IDE / EDI
-## Tiered Application
-## HTTP
-## Service web
-## Managed Beans
-## JSF
-## EL
-## Facelet
-## CDI
-## Beans d'entreprise
-## EJB
 ## Jax-RS
-## REST
 ## Jax-WS
-## SOAP
-## JPA
-## legacy
-## ERP
 ## JDBC
-## Base de données
-## SQL
-## JTA
-## Transaction
-## Serveur HTTP
-## Conteneur Web
-## Composant Web
-## Servlet
+## JDK
+## JPA
+## JSF
+## JSR
 ## JSTL
+## JTA
+## legacy
+## Managed Beans
+## REST
 ## Scope
-## I18n
+## Serveur HTTP
+## Service web
+## Servlet
+## SOAP
+## SQL
 ## Taglib
-
+## Tiered Application
+## Transaction
