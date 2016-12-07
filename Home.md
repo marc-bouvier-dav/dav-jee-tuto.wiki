@@ -17,11 +17,12 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
  - [Externalisation des libellés](./Exercices-:-externalisation-libelles)
 
 2.2 JPA
----
+-------
 
  - [Entities](./Exercices-:-Entities)
 
 2.3 Configuration
+-----------------
 
  - [Externaliser la configuration](./Exercices-:-Externalisation-de-la-configuration)
 
