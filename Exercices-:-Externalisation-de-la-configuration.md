@@ -4,6 +4,8 @@ Exercice 1
 Externaliser la configuration de l'application 007-jax-ws-client-jee.
 L'url du service web distant doit être externalisée dans un fichier de properties chargé au démarrage de l'application.
 
+[Exemple de point d'injection de properties avec CDI](https://dzone.com/articles/how-to-inject-property-file-properties-with-cdi)
+
 Exercice 2
 ----------
 
