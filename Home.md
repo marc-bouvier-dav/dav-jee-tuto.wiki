@@ -29,19 +29,26 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 3. Ressources
 ==========
 
-3.1 Exemples
---------
+3.1 Configurer l'environnement de développement
+-----------------------------------------------
+
+ - []()
+ - []()
+ - [Configuer datasource connection pool dans Netbeans Payara Glassfish](./Configuer-datasource---connection-pool-dans-Netbeans---Payara---Glassfish)
+
+3.2 Exemples
+------------
 
 - [Mettre un composite component à jour (update)](http://stackoverflow.com/questions/9726818/jsf-updating-a-composite-component#)
 - [Créer une fonction EL personnalisée](http://stackoverflow.com/questions/7079978/how-to-create-a-custom-el-function)
 
-3.2 Livres
+3.3 Livres
 ----------
 
-3.3 Youtube
+3.4 Youtube
 -----------
 
-3.4 Blogs
+3.5 Blogs
 ---------
 
 
