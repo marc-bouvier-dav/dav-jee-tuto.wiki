@@ -32,8 +32,8 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 3.1 Configurer l'environnement de développement
 -----------------------------------------------
 
- - []()
- - []()
+ - [Utiliser la vm contenant l'environnement de développement avec virtualbox](./Utiliser-la-vm-contenant-l'environnement-de-développement-avec-virtualbox)
+ - [Installer Payara dans Netbeans](./Installer-Payara-dans-Netbeans)
  - [Configuer datasource connection pool dans Netbeans Payara Glassfish](./Configuer-datasource---connection-pool-dans-Netbeans---Payara---Glassfish)
 
 3.2 Exemples
