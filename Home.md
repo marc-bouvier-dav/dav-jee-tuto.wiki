@@ -1,16 +1,14 @@
 Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 
-1. Support de formation
-====================
+## 1. Support de formation
 
  - [Plaquette de la formation](https://docs.google.com/presentation/d/1awLojEAzBs3Q5Qr5qpSFAFd5L0T2q6T-iTgk72UhUhQ/edit?usp=sharing)
  - [Support de la formation (session 1)](https://docs.google.com/presentation/d/1dZ1Pm5hClmd_zUoxkQ_AnXqLjeD0w9PAckaBZl268ws/edit?usp=sharing)
 
-2. Exercices
-=========
+## 2. Exercices
 
-2.1 JSF
----
+
+### 2.1 JSF
 
  - [composite:component](./Exercices-:-composite:composant)
  - [templating](./Exercices-:-templating)
@@ -27,7 +25,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
  - [Externaliser la configuration](./Exercices-:-Externalisation-de-la-configuration)
 
 3. Ressources
-==========
+=============
 
 3.1 Configurer l'environnement de développement
 -----------------------------------------------
