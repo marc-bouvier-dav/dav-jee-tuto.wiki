@@ -36,11 +36,11 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 - [Mettre un composite component à jour (update)](http://stackoverflow.com/questions/9726818/jsf-updating-a-composite-component#)
 - [Créer une fonction EL personnalisée](http://stackoverflow.com/questions/7079978/how-to-create-a-custom-el-function)
 
-3.3 Livres
+## 3.3 Livres
 
-3.4 Youtube
+## 3.4 Youtube
 
-3.5 Blogs
+## 3.5 Blogs
 
 
 # 4. Tutoriaux Officiels Oracle
@@ -52,7 +52,7 @@ Bienvenue sur le Wiki de l'initiation à Java EE 6/7.
 - [Java EE 6 tutorial (PDF)](http://docs.oracle.com/javaee/6/tutorial/doc/javaeetutorial6.pdf)
 - [Java EE 6 tutorial (HTML)](http://docs.oracle.com/javaee/6/tutorial/doc/)
 
-4.2 Jave EE 7
+## 4.2 Jave EE 7
 
 - [Java EE 7 documentation](https://docs.oracle.com/javaee/7/index.html)
 - [Java EE 7 introduction à la plateforme](https://docs.oracle.com/javaee/7/firstcup/index.html)
